@@ -64,7 +64,7 @@ StatsBomb events ──► possessions ──► temporal abstraction ──► 
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-username>/possession-patterns.git
+git clone https://github.com/EsteeCohen/possession-patterns.git
 cd possession-patterns
 pip install -r requirements.txt
 
